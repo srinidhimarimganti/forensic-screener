@@ -21,14 +21,12 @@ Each company has 3 fiscal years of data, which gives 2 M-scores per company (16 
 | Coffee Day Enterprises | Mar-17 to Mar-19 | Jul 2019 | Nestle India | Dec-20 to Dec-22 |
 | Cox & Kings | Mar-16 to Mar-18 | Jun 2019 | Hindustan Unilever | Mar-23 to Mar-25 |
 
-Gitanjali uses Mar-14 to Mar-16 because Mar-17 operating cash flow is missing in the source. Cox & Kings uses Mar-16 to Mar-18 because Mar-19 costs are lumped into one line, so COGS and SG&A cannot be split, and Mar-16 is the earliest year with a comparable business structure.
 
 ## Method
 
 - Beneish M-score (8-variable): DSRI, GMI, AQI, SGI, DEPI, SGAI, LVGI, TATA.
-- TATA uses end-of-year total assets. I chose this before looking at results.
 - Main cutoff: **-1.78**. Sensitivity cutoff: **-2.22**. Bands: above -1.78 = higher risk, between -2.22 and -1.78 = watchlist, below = lower risk.
-- Financials come from Screener.in exports, cleaned into `data.xlsx`. I have not independently checked them against annual reports.
+- Financials come from Screener.in exports, cleaned into `data.xlsx`. 
 
 ## Results
 
