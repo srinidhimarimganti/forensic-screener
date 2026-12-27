@@ -1,6 +1,6 @@
 # Forensic Screener: Beneish M-Score on Indian Companies
 
-A small Python project testing whether the Beneish M-score can spot accounting manipulation *before* a company's problems became public.
+A Python project testing whether the Beneish M-score can spot accounting manipulation *before* a company's problems became public.
 
 ## Summary
 
